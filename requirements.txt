@@ -1,0 +1,9 @@
+langchain
+langsmith
+langgraph
+google-genAI
+dotenv
+geopy
+setuptools
+typeguard
+jinja2
